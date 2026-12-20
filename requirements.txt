@@ -1,0 +1,12 @@
+ImageHash==5.0.3
+iniconfig==2.3.1
+numpy==2.5.5
+packaging==26.4
+pillow==13.0.0
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0
+PyWavelets==1.10.0
+scipy==1.18.1
+# Editable Git install with no remote (slikodup==0.1.0)
+-e /home/samo/Projects/slikodup
